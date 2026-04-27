@@ -1,0 +1,6 @@
+{
+  "name": "Chronos AI: Smart Timetable Assistant",
+  "description": "An AI-powered academic scheduling assistant that helps students manage classes, assignments, and study time with natural language interactions and conflict resolution.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["AI Scheduling", "Calendar Management", "Task Tracking"]
+}
